@@ -1,30 +1,71 @@
 import { Platform } from "react-native";
 
-const tintColorLight = "#007AFF";
-const tintColorDark = "#0A84FF";
+export const AppColors = {
+  primary: "#2E7D32",
+  primaryDark: "#1B5E20",
+  secondary: "#FFA726",
+  background: "#FAFAFA",
+  surface: "#FFFFFF",
+  error: "#D32F2F",
+  success: "#388E3C",
+  textPrimary: "#212121",
+  textSecondary: "#757575",
+  divider: "#E0E0E0",
+  statusDue: "#FF6F00",
+  statusPaid: "#43A047",
+  statusPrepaid: "#1E88E5",
+  statusSalary: "#7B1FA2",
+};
+
+const tintColorLight = AppColors.primary;
+const tintColorDark = "#4CAF50";
 
 export const Colors = {
   light: {
-    text: "#11181C",
+    text: AppColors.textPrimary,
+    textSecondary: AppColors.textSecondary,
     buttonText: "#FFFFFF",
     tabIconDefault: "#687076",
     tabIconSelected: tintColorLight,
-    link: "#007AFF",
-    backgroundRoot: "#FFFFFF", // Elevation 0
-    backgroundDefault: "#F2F2F2", // Elevation 1
-    backgroundSecondary: "#E6E6E6", // Elevation 2
-    backgroundTertiary: "#D9D9D9", // Elevation 3
+    link: AppColors.primary,
+    backgroundRoot: AppColors.background,
+    backgroundDefault: "#F2F2F2",
+    backgroundSecondary: "#E6E6E6",
+    backgroundTertiary: "#D9D9D9",
+    surface: AppColors.surface,
+    primary: AppColors.primary,
+    primaryDark: AppColors.primaryDark,
+    secondary: AppColors.secondary,
+    error: AppColors.error,
+    success: AppColors.success,
+    divider: AppColors.divider,
+    statusDue: AppColors.statusDue,
+    statusPaid: AppColors.statusPaid,
+    statusPrepaid: AppColors.statusPrepaid,
+    statusSalary: AppColors.statusSalary,
   },
   dark: {
     text: "#ECEDEE",
+    textSecondary: "#9BA1A6",
     buttonText: "#FFFFFF",
     tabIconDefault: "#9BA1A6",
     tabIconSelected: tintColorDark,
-    link: "#0A84FF",
-    backgroundRoot: "#1F2123", // Elevation 0
-    backgroundDefault: "#2A2C2E", // Elevation 1
-    backgroundSecondary: "#353739", // Elevation 2
-    backgroundTertiary: "#404244", // Elevation 3
+    link: "#4CAF50",
+    backgroundRoot: "#1A1A1A",
+    backgroundDefault: "#2A2C2E",
+    backgroundSecondary: "#353739",
+    backgroundTertiary: "#404244",
+    surface: "#252525",
+    primary: "#4CAF50",
+    primaryDark: "#2E7D32",
+    secondary: "#FFB74D",
+    error: "#EF5350",
+    success: "#66BB6A",
+    divider: "#404040",
+    statusDue: "#FFB74D",
+    statusPaid: "#66BB6A",
+    statusPrepaid: "#42A5F5",
+    statusSalary: "#AB47BC",
   },
 };
 
@@ -93,13 +134,9 @@ export const Typography = {
 
 export const Fonts = Platform.select({
   ios: {
-    /** iOS `UIFontDescriptorSystemDesignDefault` */
     sans: "system-ui",
-    /** iOS `UIFontDescriptorSystemDesignSerif` */
     serif: "ui-serif",
-    /** iOS `UIFontDescriptorSystemDesignRounded` */
     rounded: "ui-rounded",
-    /** iOS `UIFontDescriptorSystemDesignMonospaced` */
     mono: "ui-monospace",
   },
   default: {

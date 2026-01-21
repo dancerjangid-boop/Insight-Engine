@@ -1,12 +1,21 @@
 import React from "react";
 import { createNativeStackNavigator } from "@react-navigation/native-stack";
+
 import MainTabNavigator from "@/navigation/MainTabNavigator";
-import ModalScreen from "@/screens/ModalScreen";
+import AddClientScreen from "@/screens/AddClientScreen";
+import EditClientScreen from "@/screens/EditClientScreen";
+import EditMessageScreen from "@/screens/EditMessageScreen";
+import SelectClientsScreen from "@/screens/SelectClientsScreen";
+import ReminderConfirmScreen from "@/screens/ReminderConfirmScreen";
 import { useScreenOptions } from "@/hooks/useScreenOptions";
 
 export type RootStackParamList = {
   Main: undefined;
-  Modal: undefined;
+  AddClient: undefined;
+  EditClient: { clientId: string };
+  EditMessage: undefined;
+  SelectClients: undefined;
+  ReminderConfirm: { clientIds: string[] };
 };
 
 const Stack = createNativeStackNavigator<RootStackParamList>();
@@ -22,11 +31,43 @@ export default function RootStackNavigator() {
         options={{ headerShown: false }}
       />
       <Stack.Screen
-        name="Modal"
-        component={ModalScreen}
+        name="AddClient"
+        component={AddClientScreen}
         options={{
           presentation: "modal",
-          headerTitle: "Modal",
+          headerTitle: "Add Client",
+        }}
+      />
+      <Stack.Screen
+        name="EditClient"
+        component={EditClientScreen}
+        options={{
+          presentation: "modal",
+          headerTitle: "Edit Client",
+        }}
+      />
+      <Stack.Screen
+        name="EditMessage"
+        component={EditMessageScreen}
+        options={{
+          presentation: "modal",
+          headerTitle: "Edit Message",
+        }}
+      />
+      <Stack.Screen
+        name="SelectClients"
+        component={SelectClientsScreen}
+        options={{
+          presentation: "modal",
+          headerTitle: "Select Clients",
+        }}
+      />
+      <Stack.Screen
+        name="ReminderConfirm"
+        component={ReminderConfirmScreen}
+        options={{
+          presentation: "modal",
+          headerTitle: "Confirm",
         }}
       />
     </Stack.Navigator>
