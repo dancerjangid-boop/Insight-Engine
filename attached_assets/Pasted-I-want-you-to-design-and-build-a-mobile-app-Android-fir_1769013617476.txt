@@ -1,0 +1,129 @@
+I want you to design and build a mobile app (Android first, later scalable) that works like a simple accounting and dues reminder app for business owners.
+
+1️⃣ Login & User System
+
+App must have login and signup system
+
+Only logged-in users can access the app
+
+Each user’s data should be private and secure
+
+2️⃣ Client & Customer Management
+
+User (owner) can add customers/clients
+
+For each client, user can enter:
+
+Client Name
+
+Phone Number
+
+WhatsApp Number
+
+Total Amount
+
+Paid Amount
+
+Remaining Dues
+
+Payment Type (Due / Paid / Prepaid)
+
+Salary option (for staff salaries)
+
+3️⃣ Dues & Salary Reminder System
+
+App should work as a reminder for dues, receivable payments, and salaries
+
+Owner can select single client OR all clients
+
+With one-click reminder, app should send:
+
+SMS message
+
+WhatsApp message
+
+4️⃣ Reminder Message Content (Exact Message)
+
+When reminder is sent, this message should go automatically:
+
+"Hello sir, your dues are remaining. Please pay for future welfare of our work and your responsibility. Thank you."
+
+(Message should be editable in future)
+
+5️⃣ One-Click Reminder Feature
+
+Button: “Remind All Due Clients”
+
+Button: “Remind Selected Client”
+
+App automatically sends reminder to:
+
+Only due clients
+
+Not prepaid or fully paid clients
+
+6️⃣ Payment Status Pages
+
+App should have separate pages / tabs:
+
+Due Clients
+
+Paid Clients
+
+Prepaid Clients
+
+Salary Pending
+
+Salary Paid
+
+So owner can easily see:
+
+Who has paid
+
+Who has prepaid
+
+Who still has dues
+
+7️⃣ Dashboard
+
+Total Due Amount
+
+Total Received Amount
+
+Number of Due Clients
+
+Number of Paid Clients
+
+8️⃣ UI & UX
+
+Simple and clean design
+
+Easy for small business owners
+
+Fast and lightweight
+
+No complex accounting terms
+
+9️⃣ Tech Requirements
+
+Database to store all client and payment data
+
+SMS API integration
+
+WhatsApp API integration
+
+Scalable for future updates
+
+Data backup support
+
+🔟 Future Ready Features (Optional)
+
+Export data to Excel/PDF
+
+Monthly reminder automation
+
+Language support (English + local language)
+
+Cloud sync
+
+Build the app in a professional, secure, and scalable way, keeping small business owners in mind.
